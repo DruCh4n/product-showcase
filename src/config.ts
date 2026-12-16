@@ -4,8 +4,8 @@
  */
 export const CONFIG = {
   brand: 'Arusta',
-  whatsapp: '',
-  email: '',
+  whatsapp: '6282114412187',
+  email: 'andrewhelenantoo99@gmail.com',
   instagram: '',
   city: 'Indonesia',
   /** Starting prices in rupiah for the three packages (shown as "from Rp …"). */
